@@ -1,114 +1,107 @@
-# ZenoAI - Interactive Coding Assistant
+# ZenoAI by ReyLabX
 
-A clean, well-architected AI coding assistant following clean architecture principles.
+An intelligent AI agent that lets developers talk to their PC and delegate all the heavy lifting. Simply prompt and orchestrate - the agent handles everything else.
 
-## Architecture Overview
+## What is ZenoAI?
 
-This project follows **Clean Architecture** principles with clear separation of concerns:
+ZenoAI is your personal coding companion that transforms how you interact with your development environment. Instead of manually executing commands, debugging issues, or writing boilerplate code, you simply describe what you want - and ZenoAI makes it happen.
 
-```
-zenoai/
-├── app/                    # 🎯 Application Layer
-│   ├── cli.py             # Command line interface
-│   └── main.py            # Main application logic (CleanAgent)
-│
-├── domain/                 # 🏢 Domain Layer (Business Logic)
-│   ├── entities/          # Business entities
-│   ├── interfaces/        # Abstract interfaces
-│   └── services/          # Domain services
-│       ├── agent_service.py    # Core agent orchestration
-│       └── tool_executor.py    # Tool execution service
-│
-├── infrastructure/        # 🔧 Infrastructure Layer
-│   ├── llm/              # Large Language Model integration
-│   │   └── client.py     # LLM client implementation
-│   ├── storage/          # Data persistence
-│   │   └── memory.py     # Memory management
-│   ├── tools/            # External tool integrations
-│   │   ├── file_operations.py
-│   │   ├── search_tools.py
-│   │   └── shell_executor.py
-│   └── ui/               # User interface components
-│       ├── console_ui.py      # Console interface
-│       └── progress_display.py # Progress tracking
-│
-└── shared/               # 🔗 Shared Utilities
-    ├── constants.py      # Application constants
-    ├── exceptions.py     # Custom exceptions
-    ├── security.py       # Security controls
-    └── utils.py          # Utility functions
-```
+**The Vision**: Developers should focus on creative problem-solving and architecture decisions, not repetitive tasks. ZenoAI handles the execution while you handle the strategy.
 
-## Key Features
+## 🚀 Core Features
 
-- **Clean Architecture**: Proper separation of concerns
-- **Domain-Driven Design**: Business logic isolated in domain layer
-- **Dependency Inversion**: Infrastructure depends on domain, not vice versa
-- **Single Responsibility**: Each module has one clear purpose
-- **SOLID Principles**: Well-structured, maintainable code
+### 💬 Natural Language Interface
+- **Conversational Coding**: Talk to your computer like a colleague
+- **Context-Aware**: Understands your project structure and requirements
+- **Minimal Prompting**: Describe what you want, not how to do it
 
-## Running the Application
+### 🤖 Autonomous Agent Capabilities
+- **Code Analysis**: Deep dive into codebases, understand patterns and architecture
+- **Terminal Mastery**: Execute commands, manage processes, handle system operations
+- **Intelligent Debugging**: Trace bugs, analyze stack traces, suggest fixes
+- **Smart Code Generation**: Create files, functions, and features following best practices
+- **Automated Refactoring**: Improve code quality while preserving functionality
+- **Documentation Generation**: Create and maintain docs automatically
+- **Test Suite Creation**: Build comprehensive test coverage
+- **Security Scanning**: Detect vulnerabilities and security issues
+- **Performance Analysis**: Identify bottlenecks and optimization opportunities
+
+### 🛠️ Developer Workflow Integration
+- **File Operations**: Read, write, search, and modify files intelligently
+- **Version Control**: Git operations with smart commit messages
+- **Package Management**: Handle dependencies, builds, and deployments
+- **Multi-Language Support**: Python, JavaScript, Java, C++, Go, Rust, and more
+- **IDE Integration**: Works with your existing development environment
+- **Error Resolution**: Automatically fix common errors and warnings
+
+### 🎯 Orchestration Over Implementation
+- **High-Level Direction**: You provide the vision, ZenoAI handles the details
+- **Minimal Manual Work**: Reduce repetitive tasks to simple prompts
+- **Smart Defaults**: Intelligent choices based on project context
+- **Progressive Enhancement**: Iterative improvements with feedback loops
+
+## 🏃‍♂️ Quick Start
 
 ```bash
-# Run the main application
+# Launch ZenoAI
 python run_clean_agent.py
 
-# Or run directly from the CLI module
+# Or run directly from the CLI
 python -m zenoai.app.cli
 ```
 
-## Code Quality Improvements
+## 💡 Usage Examples
 
-### Before (Issues):
-- ❌ Multiple duplicate agent files (agent.py, enhanced_agent.py, improved_agent.py, etc.)
-- ❌ Monolithic structure with tools scattered in single directory
-- ❌ Circular dependencies and unclear boundaries
-- ❌ Mixed concerns (UI logic mixed with business logic)
-- ❌ Inconsistent naming conventions
+### Code Analysis
+```
+"Analyze this codebase and tell me about the architecture"
+"Find all the TODO comments in my project"
+"Show me potential security vulnerabilities"
+```
 
-### After (Clean Architecture):
-- ✅ Single responsibility principle - each file has one clear purpose
-- ✅ Layered architecture with proper dependency direction
-- ✅ Clear separation between domain logic and infrastructure
-- ✅ Consistent naming following clean code principles
-- ✅ Eliminated duplicate and unused code
-- ✅ Modular, testable, and maintainable structure
+### Development Tasks
+```
+"Create a new REST API endpoint for user authentication"
+"Debug why my tests are failing"
+"Refactor this function to be more efficient"
+"Add error handling to all my API routes"
+```
 
-## Layer Responsibilities
+### System Operations
+```
+"Install the missing dependencies"
+"Run the test suite and fix any failures"
+"Deploy this to production"
+"Create a Git commit with these changes"
+```
 
-### 🎯 Application Layer
-- Entry points and CLI interfaces
-- Orchestrates use cases
-- Handles user input/output
+## 🎯 The ZenoAI Advantage
 
-### 🏢 Domain Layer  
-- Core business logic
-- Domain entities and value objects
-- Domain services and interfaces
-- Independent of external concerns
+### Traditional Development:
+1. ❌ Write boilerplate code manually
+2. ❌ Debug step-by-step through complex issues
+3. ❌ Context-switch between tools and terminals
+4. ❌ Remember syntax and best practices
+5. ❌ Handle repetitive configuration tasks
 
-### 🔧 Infrastructure Layer
-- External integrations (LLM, file system, UI)
-- Implementation of domain interfaces
-- Technical details and frameworks
+### With ZenoAI:
+1. ✅ Describe what you need - get working code
+2. ✅ "Fix this bug" - get root cause analysis and solution
+3. ✅ Single interface for all development tasks
+4. ✅ Best practices applied automatically
+5. ✅ Automated handling of routine tasks
 
-### 🔗 Shared Layer
-- Common utilities and constants
-- Custom exceptions
-- Cross-cutting concerns
+## 🚀 Getting Started
 
-## Benefits of This Architecture
+1. **Clone & Setup**: Get ZenoAI running in your environment
+2. **Point & Prompt**: Direct ZenoAI to your project directory
+3. **Start Commanding**: Begin with simple requests like "analyze this code"
+4. **Scale Up**: Graduate to complex tasks like "build a complete feature"
 
-1. **Maintainability**: Easy to modify and extend
-2. **Testability**: Each layer can be tested independently
-3. **Flexibility**: Easy to swap implementations
-4. **Clarity**: Clear boundaries and responsibilities
-5. **Scalability**: Can grow without becoming messy
+## 🤝 Contributing
 
-## Development Guidelines
+ZenoAI is built for developers, by developers. Contributions welcome!
 
-- Keep domain layer pure (no external dependencies)
-- Use dependency injection for infrastructure components
-- Follow consistent naming conventions
-- Maintain single responsibility principle
-- Write tests for each layer independently
+---
+
+**Built by ReyLabX** - Empowering developers to focus on what matters: solving problems, not wrestling with tools.
