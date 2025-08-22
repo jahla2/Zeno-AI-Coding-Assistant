@@ -1,0 +1,24 @@
+"""
+Shared constants for ZenoAI application
+"""
+
+# API Configuration
+DEFAULT_MODEL = "claude-3-5-sonnet-20241022"
+DEFAULT_MAX_TOKENS = 8192
+DEFAULT_TEMPERATURE = 0.0
+
+# Memory settings
+MAX_MEMORY_EPISODES = 1000
+CONTEXT_WINDOW_SIZE = 2
+
+# UI Configuration
+DEFAULT_UI_WIDTH = 120
+PROGRESS_REFRESH_RATE = 2
+
+# File operation limits
+MAX_FILE_SIZE = 10 * 1024 * 1024  # 10MB
+MAX_SEARCH_RESULTS = 100
+
+# Tool execution
+TOOL_TIMEOUT_SECONDS = 60
+MAX_TOOL_RETRIES = 3
